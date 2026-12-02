@@ -1,0 +1,434 @@
+{
+   "account_status": {
+      "message": "Stav"
+   },
+   "account_status_premium": {
+      "message": "Prémium ($1)"
+   },
+   "account_title": {
+      "message": "Účet"
+   },
+   "add_lang": {
+      "message": "Pridať jazyk"
+   },
+   "always_copy_url": {
+      "message": "Vždy kopírovať URL"
+   },
+   "always_download_as_menu": {
+      "message": "Vždy stiahnuť ako…"
+   },
+   "appDesc": {
+      "message": "Sťahovanie videí z webu."
+   },
+   "appLongDesc": {
+      "message": "Sťahujte videá z webu. Jednoducho, šikovne a bez sledovania.\n\nNajlepší nástroj na sťahovanie videí už viac ako 10 rokov!\n\nVideo Download Helper podporuje viac ako 1000 webových stránok (Dash, HLS, MPD, …), živé prenosy, vysoké rozlíšenie a konverziu do vašich obľúbených formátov (MP4, MKV, WebM, …). Video Download Helper podporuje aj sťahovanie zvuku (extrahovanie zvuku z videí do MP3).\n"
+   },
+   "appLongDescGoogleAddendum": {
+      "message": "Upozorňujeme, že toto rozšírenie nepodporuje YouTube.\n"
+   },
+   "appearance_title": {
+      "message": "Vzhľad"
+   },
+   "audio_only_for_this_website": {
+      "message": "Pre túto webovú stránku vždy iba zvuk"
+   },
+   "back": {
+      "message": "Späť"
+   },
+   "bad_download_subdirectory_warning": {
+      "message": "Zadaný podadresár nie je platný."
+   },
+   "behavior_title": {
+      "message": "Správanie"
+   },
+   "cancel": {
+      "message": "Zrušiť"
+   },
+   "change_browser_download_directory": {
+      "message": "Zmeniť adresár sťahovania v prehliadači"
+   },
+   "change_saveas_setting": {
+      "message": "Zmeniť nastavenie"
+   },
+   "clear_downloaded_tooltip": {
+      "message": "Vymazať dokončené sťahovania"
+   },
+   "clear_history": {
+      "message": "Vymazať históriu"
+   },
+   "complete_title": {
+      "message": "Dokončené"
+   },
+   "controls_title": {
+      "message": "Ovládacie prvky"
+   },
+   "copy_to_clipboard": {
+      "message": "Skopírovať informácie do schránky"
+   },
+   "copy_url": {
+      "message": "Kopírovať URL"
+   },
+   "delete_file_button_tooltip": {
+      "message": "Odstrániť súbor"
+   },
+   "details": {
+      "message": "Podrobnosti"
+   },
+   "disable_history": {
+      "message": "Nepamätať si moju históriu"
+   },
+   "download_as_button_and_menu": {
+      "message": "Stiahnuť ako…"
+   },
+   "download_audio_and_video_menu": {
+      "message": "Stiahnuť zvuk a video"
+   },
+   "download_audio_button": {
+      "message": "Zvuk"
+   },
+   "download_audio_only_menu": {
+      "message": "Stiahnuť zvuk"
+   },
+   "download_button": {
+      "message": "Stiahnuť"
+   },
+   "download_directory_button_tooltip": {
+      "message": "Zobraziť priečinok sťahovania"
+   },
+   "download_directory_description": {
+      "message": "Videá sa sťahujú do predvoleného adresára sťahovania v prehliadači. Môžete tiež zadať podadresár. Adresáre sťahovania pre jednotlivé webové stránky je možné nastaviť pomocou nástroja smartnaming."
+   },
+   "download_directory_title": {
+      "message": "Adresár sťahovania"
+   },
+   "download_failed": {
+      "message": "Sťahovanie zlyhalo"
+   },
+   "download_failed_description": {
+      "message": "Bohužiaľ sa nám nepodarilo stiahnuť toto konkrétne médium. Snažíme sa podporovať čo najviac webových stránok, takže by nám veľmi pomohlo, keby ste túto chybu nahlásili (je to anonymné!)."
+   },
+   "download_interrupted": {
+      "message": "Sťahovanie bolo prerušené"
+   },
+   "download_interrupted_description": {
+      "message": "Podarilo sa nám stiahnuť váš súbor, ale vyskytli sa problémy so sieťou, takže súbor môže byť kratší, ako sa očakávalo. Snažíme sa podporovať čo najviac webových stránok, preto by nám veľmi pomohlo, keby ste tento problém nahlásili (je to anonymné!)."
+   },
+   "download_subdirectory": {
+      "message": "Podadresár sťahovania"
+   },
+   "download_title": {
+      "message": "Sťahovanie"
+   },
+   "download_with_drm_failed_description": {
+      "message": "Niečo nefungovalo. A myslíme si, že toto video má DRM. Videá s DRM nepodporujeme."
+   },
+   "enable_history": {
+      "message": "Povoliť históriu"
+   },
+   "font_size_default": {
+      "message": "Predvolená"
+   },
+   "font_size_large": {
+      "message": "Veľká"
+   },
+   "font_size_title": {
+      "message": "Veľkosť textu"
+   },
+   "font_size_verylarge": {
+      "message": "Veľmi veľká"
+   },
+   "free_account": {
+      "message": "Bezplatný plán"
+   },
+   "get_premium_button": {
+      "message": "Získajte Prémium"
+   },
+   "get_premium_description": {
+      "message": "Užívajte si neobmedzené sťahovanie a najlepšiu dostupnú kvalitu bez akýchkoľvek obmedzení."
+   },
+   "help_button_tooltip": {
+      "message": "Pomoc"
+   },
+   "hide_complete_button": {
+      "message": "skryť"
+   },
+   "history_button_tooltip": {
+      "message": "Zobraziť históriu sťahovania"
+   },
+   "history_limit": {
+      "message": "Vymazať históriu sťahovania po X dňoch"
+   },
+   "history_title": {
+      "message": "História sťahovania"
+   },
+   "history_warning": {
+      "message": "Nezaznamenávame vašu históriu sťahovania. Chcete, aby si Video Download Helper zapamätal vašu históriu sťahovania?"
+   },
+   "history_warning_2": {
+      "message": "Nebojte sa, všetko zostane vo vašom zariadení. Ceníme si vaše súkromie."
+   },
+   "languages_title": {
+      "message": "Jazyky"
+   },
+   "leave_review_button": {
+      "message": "Napísať recenziu"
+   },
+   "leave_review_description": {
+      "message": "Dúfame, že sa vám Video Download Helper páči :) Nevadilo by vám napísať peknú recenziu na webovej stránke doplnku?"
+   },
+   "max_parallel_downloads": {
+      "message": "Maximálny počet súbežných sťahovaní"
+   },
+   "media_discovered_ordering_title": {
+      "message": "Stratégia triedenia médií"
+   },
+   "move_lang_down": {
+      "message": "Posunúť nadol"
+   },
+   "move_lang_up": {
+      "message": "Posunúť nahor"
+   },
+   "my_account_button": {
+      "message": "Môj účet"
+   },
+   "next_download": {
+      "message": "Ďalšie sťahovanie:"
+   },
+   "no_downloads_yet": {
+      "message": "Zatiaľ žiadne záznamy."
+   },
+   "no_youtube": {
+      "message": "Sťahovanie z YouTube nie je povolené"
+   },
+   "no_youtube_description": {
+      "message": "Internetový obchod Chrome bohužiaľ nepovoľuje rozšírenia na sťahovanie videí z YouTube, takže túto funkciu sme nemohli zahrnúť do verzie rozšírenia pre Chrome."
+   },
+   "no_youtube_description_2": {
+      "message": "Použite Firefox alebo Microsoft Edge"
+   },
+   "nomedia_description": {
+      "message": "Spustite video (a preskočte reklamy, ak sú nejaké), aby ste pomohli rozpoznať médiá. Alebo nahláste chýbajúce médiá."
+   },
+   "nomedia_reload_button": {
+      "message": "Vynútiť detekciu"
+   },
+   "nomedia_reload_button_tooltip": {
+      "message": "Vynútiť opätovné načítanie stránky (vymazať súbory cookie)"
+   },
+   "nomedia_title": {
+      "message": "Nevidíte médiá, ktoré hľadáte?"
+   },
+   "one_hundred_downloads_title": {
+      "message": "Stiahli ste si 100 videí!"
+   },
+   "open_source_tab_button_tooltip": {
+      "message": "Otvoriť kartu zdroja"
+   },
+   "order_media_by_newest": {
+      "message": "Najnovšie ako prvé"
+   },
+   "order_media_by_oldest": {
+      "message": "Najstaršie ako prvé"
+   },
+   "order_media_smart": {
+      "message": "Inteligentné (odporúčané)"
+   },
+   "panel_position_title": {
+      "message": "Poloha panelu"
+   },
+   "play": {
+      "message": "Prehrať"
+   },
+   "popup_size_big": {
+      "message": "Veľká"
+   },
+   "popup_size_medium": {
+      "message": "Stredná"
+   },
+   "popup_size_small": {
+      "message": "Malá"
+   },
+   "popup_size_title": {
+      "message": "Veľkosť okna"
+   },
+   "prefer_mkv": {
+      "message": "Sťahovať ako MKV, ak je to možné"
+   },
+   "prefer_original_audio": {
+      "message": "Uprednostniť pôvodný zvuk"
+   },
+   "preferred_quality": {
+      "message": "Preferovaná kvalita videa"
+   },
+   "preferred_quality_1080p": {
+      "message": "1080p (dobré predvolené nastavenie)"
+   },
+   "preferred_quality_480p": {
+      "message": "480p (rýchlejšie sťahovanie, nižšie rozlíšenie)"
+   },
+   "preferred_quality_720p": {
+      "message": "720p (rýchle sťahovanie, nízke rozlíšenie)"
+   },
+   "preferred_quality_highest": {
+      "message": "Najvyššia (pomalé sťahovanie, vysoké rozlíšenie)"
+   },
+   "premium_required": {
+      "message": "Vyžaduje sa stav Prémium"
+   },
+   "premium_yt_required_description": {
+      "message": "Bez stavu Prémium je možné sťahovať z YouTube až 2 hodiny po predchádzajúcom sťahovaní."
+   },
+   "preview_mode_image": {
+      "message": "Obrázok"
+   },
+   "preview_mode_none": {
+      "message": "Vypnuté"
+   },
+   "preview_mode_title": {
+      "message": "Ukážka médií"
+   },
+   "preview_mode_video": {
+      "message": "Krátky náhľad videa"
+   },
+   "private_browsing_button": {
+      "message": "Zmeniť nastavenie súkromného prehliadania"
+   },
+   "private_browsing_notifications": {
+      "message": "Zobraziť upozornenie pri súkromnom sťahovaní"
+   },
+   "private_browsing_title": {
+      "message": "Súkromné prehliadanie"
+   },
+   "private_browsing_warning": {
+      "message": "Video Download Helper nie je povolený v súkromných oknách ani v oknách inkognito. Túto možnosť musíte zapnúť manuálne (nie je to povinné)."
+   },
+   "remove_lang": {
+      "message": "Odstrániť jazyk"
+   },
+   "rename_short": {
+      "message": "Premenovať"
+   },
+   "report": {
+      "message": "Nahlásiť"
+   },
+   "reported_thankyou": {
+      "message": "Ďakujeme!"
+   },
+   "reporting": {
+      "message": "Nahlasuje sa…"
+   },
+   "reset_settings": {
+      "message": "Obnoviť nastavenia"
+   },
+   "restart_addon": {
+      "message": "Znova načítať doplnok"
+   },
+   "restore_purchase_button": {
+      "message": "Obnoviť nákup"
+   },
+   "retry_download_button_tooltip": {
+      "message": "Zopakovať stiahnutie"
+   },
+   "rm_notifications_all": {
+      "message": "Zavrieť všetky oznámenia"
+   },
+   "saveas_detected_warning": {
+      "message": "Zistili sme, že váš prehliadač po dokončení sťahovania zobrazuje dialógové okno „Uložiť ako“. Odporúčame túto možnosť vypnúť v nastaveniach prehliadača"
+   },
+   "setting_button_tooltip": {
+      "message": "Nastavenia"
+   },
+   "settings_audio_tracks_title": {
+      "message": "Preferované zvukové stopy"
+   },
+   "settings_history_title": {
+      "message": "História"
+   },
+   "settings_include_subtitles": {
+      "message": "Zahrnúť titulky"
+   },
+   "settings_subtitles_title": {
+      "message": "Preferované jazyky titulkov"
+   },
+   "show_all_history_button": {
+      "message": "zobraziť všetky"
+   },
+   "show_in_context_menu": {
+      "message": "Príkazy dostupné po kliknutí pravým tlačidlom na stránke"
+   },
+   "show_in_popup_button_tooltip": {
+      "message": "Zobraziť vo vyskakovacom okne"
+   },
+   "show_in_sidebar_button_tooltip": {
+      "message": "Zobraziť na bočnom paneli"
+   },
+   "show_nomedia_button": {
+      "message": "Žiadne video?"
+   },
+   "show_nomedia_button_tooltip": {
+      "message": "Ak nemôžete nájsť svoje video, kliknite sem"
+   },
+   "show_notification": {
+      "message": "Po dokončení sťahovania zobraziť upozornenie"
+   },
+   "stop": {
+      "message": "Zastaviť"
+   },
+   "theme_dark": {
+      "message": "tmavá"
+   },
+   "theme_light": {
+      "message": "svetlá"
+   },
+   "theme_system": {
+      "message": "systém"
+   },
+   "theme_title": {
+      "message": "Téma"
+   },
+   "throttle_youtube": {
+      "message": "Spomaliť YouTube (pomalšie sťahovanie, ale menšia pravdepodobnosť zablokovania)"
+   },
+   "tos_accept": {
+      "message": "Prijať"
+   },
+   "tos_description": {
+      "message": "Video Download Helper je určený len na zákonné použitie. Za obsah, ktorý sťahujete, a za spôsob jeho použitia zodpovedáte vy. Kliknutím na Prijať súhlasíte s našimi podmienkami používania"
+   },
+   "tos_details": {
+      "message": "Podmienky používania"
+   },
+   "tos_title": {
+      "message": "Prijmite podmienky používania"
+   },
+   "transient_history_description": {
+      "message": "Zobraziť dokončené sťahovania na paneli"
+   },
+   "translate_button_tooltip": {
+      "message": "Pomôžte preložiť VDH"
+   },
+   "use_popup": {
+      "message": "Zobraziť vo vyskakovacom okne"
+   },
+   "use_sidebar": {
+      "message": "Zobraziť na bočnom paneli"
+   },
+   "version_title": {
+      "message": "Verzia"
+   },
+   "video_not_playing_button_tooltip": {
+      "message": "Video sa neprehráva?"
+   },
+   "waiting_for_media": {
+      "message": "Čakanie na médiá..."
+   },
+   "warn_drm_tooltip": {
+      "message": "Bolo zistené DRM"
+   },
+   "youtube_too_many_downloads": {
+      "message": "Hops, zdá sa, že YouTube je zablokovaný"
+   },
+   "youtube_too_many_downloads_description": {
+      "message": "YouTube niekedy obmedzí počet požadovaných videí. Bohužiaľ s tým nemôžeme nič robiť. Skúste to znova neskôr."
+   }
+}
